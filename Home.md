@@ -1,0 +1,1 @@
+[Notion](https://drbrians.notion.site/Double-Scaling-Law-f80594c30ea14e7b95e43e7619efed1d)
